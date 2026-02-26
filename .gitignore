@@ -1,3 +1,6 @@
 .DS_Store
 __pycache__/
 .venv/
+.ipynb_checkpoints/
+pmp_presentation_analysis_executed.ipynb
+*.pyc
